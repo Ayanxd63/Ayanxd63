@@ -1,6 +1,6 @@
 <div align="center">
 
-# 𓆩⃝𝘼𝙔𝙔𝘼𝙉 ⸙-ː͢𝙓𝘿 🦅
+# KING AYAN XD 🦅
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F7B500&center=true&vCenter=true&width=600&lines=Android+Developer;WhatsApp+Bot+Builder;Content+Creator;KING+AYYAN+XD)](https://git.io/typing-svg)
 
@@ -82,6 +82,6 @@ Building **Gold AI**, WhatsApp bots & tools for everyone — free, no card, no l
 
 ✨ *Believe in yourself! Have faith in your abilities!* ✨
 
-**𓆩⃝𝘼𝙔𝙔𝘼𝙉 ⸙-ː͢𝙓𝘿 🦅 — KING AYYAN XD**
+**KING AYAN XD** 🦅
 
 </div>
